@@ -1,0 +1,6 @@
+{
+  "name": "AutoFleet ERP & Mobility V5.0",
+  "description": "Plateforme digitale intégrale de location automobile (Front-Office B2C/B2B, Espace Client Live Map & QR/PIN, PWA Mobile Chauffeur, et Back-Office ERP Flotte, Geofencing GPS & Comptabilité Analytique).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

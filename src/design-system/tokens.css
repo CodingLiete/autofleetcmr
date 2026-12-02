@@ -1,0 +1,67 @@
+:root {
+  /* Surfaces & Fonds */
+  --bg-canvas: #fafafa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f4f5;
+
+  /* Typographie */
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  /* Bordures */
+  --border-default: #e4e4e7;
+  --border-strong: #d4d4d8;
+
+  /* Actions & Focus */
+  --action-primary-bg: #18181b;
+  --action-primary-hover: #27272a;
+  --action-primary-text: #ffffff;
+  --accent-brand: #0f4c81;
+
+  /* États sémantiques */
+  --status-success-text: #15803d;
+  --status-success-bg: #f0fdf4;
+  --status-warning-text: #b45309;
+  --status-warning-bg: #fffbeb;
+  --status-danger-text: #b91c1c;
+  --status-danger-bg: #fef2f2;
+
+  /* Géométrie & Rythme */
+  --radius-control: 6px;
+  --radius-panel: 8px;
+  --shadow-popover: 0 4px 16px rgba(9, 9, 11, 0.08);
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+html {
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background-color: #09090b;
+  color: #ffffff;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
